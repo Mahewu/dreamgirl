@@ -1,0 +1,902 @@
+/* =======================================================
+   DREAM.GIRL WEBSITE
+   VERSION 4
+======================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+/* =======================================================
+RESET
+======================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+/* =======================================================
+BODY
+======================================================= */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#000;
+
+    color:white;
+
+    overflow:hidden;
+
+}
+
+/* =======================================================
+INTRO
+======================================================= */
+
+#intro{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100vh;
+
+    background:#000;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    z-index:999;
+
+}
+
+/* =======================================================
+STARS
+======================================================= */
+
+.stars{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background-image:
+
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:45px 45px;
+
+    animation:starsMove 80s linear infinite;
+
+    opacity:.3;
+
+}
+
+/* =======================================================
+INTRO TEXT
+======================================================= */
+
+.scene{
+
+    position:absolute;
+
+    font-size:42px;
+
+    font-weight:300;
+
+    text-align:center;
+
+    max-width:900px;
+
+    opacity:0;
+
+    padding:20px;
+
+}
+
+/* =======================================================
+HERO
+======================================================= */
+
+#hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    overflow:hidden;
+
+}
+
+/* =======================================================
+BACKGROUND IMAGE
+======================================================= */
+
+.cover-image{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    z-index:-2;
+
+}
+
+/* =======================================================
+OVERLAY
+======================================================= */
+
+.overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.55);
+
+    z-index:-1;
+
+}
+
+/* =======================================================
+CONTENT
+======================================================= */
+
+.hero-content{
+
+    width:90%;
+
+    max-width:900px;
+
+    text-align:center;
+
+}
+
+.hero-content h3{
+
+    font-weight:300;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+    color:#FFE4EC;
+
+}
+
+.hero-content h1{
+
+    font-size:75px;
+
+    font-family:'Great Vibes',cursive;
+
+    margin-bottom:30px;
+
+    text-shadow:
+
+    0 0 20px rgba(255,255,255,.5);
+
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+/* =======================================================
+BUTTON
+======================================================= */
+
+button{
+
+    background:white;
+
+    color:#ff3d7f;
+
+    border:none;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+
+    0 10px 40px rgba(255,255,255,.4);
+
+}
+
+/* =======================================================
+SCENE ONE
+======================================================= */
+
+#dream{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+/* =======================================================
+PHOTO
+======================================================= */
+
+.dream-image{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    z-index:-2;
+
+}
+
+/* =======================================================
+OVERLAY
+======================================================= */
+
+.dream-overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+
+    rgba(15,15,30,.60);
+
+    z-index:-1;
+
+}
+
+/* =======================================================
+TEXT
+======================================================= */
+
+.dream-content{
+
+    width:90%;
+
+    max-width:900px;
+
+    text-align:center;
+
+}
+
+.dream-content h2{
+
+    font-size:70px;
+
+    font-family:'Great Vibes',cursive;
+
+    margin-bottom:40px;
+
+    color:#FFDCE6;
+
+}
+
+.dream-content p{
+
+    font-size:24px;
+
+    margin-bottom:30px;
+
+    opacity:.95;
+
+    line-height:1.7;
+
+}
+
+/* =======================================================
+ANIMATIONS
+======================================================= */
+
+@keyframes starsMove{
+
+    from{
+
+        background-position:0 0;
+
+    }
+
+    to{
+
+        background-position:0 2000px;
+
+    }
+
+}
+
+/* =======================================================
+PHONE
+======================================================= */
+
+@media(max-width:768px){
+
+.hero-content h1{
+
+font-size:55px;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+}
+
+.scene{
+
+font-size:28px;
+
+}
+
+.dream-content h2{
+
+font-size:50px;
+
+}
+
+.dream-content p{
+
+font-size:19px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+/* ==========================================
+QUESTION
+========================================== */
+
+#question{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+.question-image{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    z-index:-2;
+
+}
+
+.question-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.60);
+
+    z-index:-1;
+
+}
+
+.question-content{
+
+    text-align:center;
+
+    max-width:900px;
+
+    padding:40px;
+
+}
+
+.small-text{
+
+    font-size:28px;
+
+    color:#ffd9e8;
+
+    margin-bottom:25px;
+
+}
+
+.question-content h2{
+
+    font-size:36px;
+
+    margin-bottom:35px;
+
+}
+
+.question-message{
+
+    font-size:22px;
+
+    line-height:2;
+
+    margin-bottom:45px;
+
+}
+
+.big-question{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    color:#ffd5e5;
+
+    margin-bottom:45px;
+
+}
+
+#yesButton{
+
+    padding:20px 50px;
+
+    font-size:22px;
+
+    border:none;
+
+    border-radius:60px;
+
+    cursor:pointer;
+
+    background:#ff4f94;
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+#yesButton:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 15px 40px rgba(255,79,148,.5);
+
+}
+
+/* ==========================================
+CELEBRATION
+========================================== */
+
+#celebration{
+
+    display:none;
+
+    height:100vh;
+
+    background:#120612;
+
+    color:white;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.celebration-content h1{
+
+    font-size:70px;
+
+    margin-bottom:30px;
+
+}
+
+.celebration-content p{
+
+    font-size:26px;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+.celebration-content h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    color:#ffb8d2;
+
+}
+
+@media(max-width:768px){
+
+.big-question{
+
+font-size:45px;
+
+}
+
+.question-content h2{
+
+font-size:28px;
+
+}
+
+.question-message{
+
+font-size:18px;
+
+}
+
+.celebration-content h1{
+
+font-size:48px;
+
+}
+
+.celebration-content p{
+
+font-size:18px;
+
+}
+
+}
+
+
+
+
+
+/* ==========================================
+QUESTION
+========================================== */
+
+#question{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+.question-image{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-2;
+
+}
+
+.question-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.60);
+
+}
+
+.question-content{
+
+    text-align:center;
+
+    color:white;
+
+    padding:30px;
+
+}
+
+.small-title{
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+    color:#ffd6e7;
+
+}
+
+.question-content h1{
+
+    font-size:65px;
+
+    margin-bottom:20px;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+.subtitle{
+
+    font-size:22px;
+
+    margin-bottom:40px;
+
+}
+
+#yesButton{
+
+    background:#ff4f94;
+
+    color:white;
+
+    border:none;
+
+    padding:20px 55px;
+
+    border-radius:50px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+#yesButton:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+DATE REVEAL
+========================================== */
+
+#dateReveal{
+
+    display:none;
+
+    min-height:100vh;
+
+    background:#120812;
+
+    color:white;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.date-card{
+
+    width:90%;
+
+    max-width:800px;
+
+    background:white;
+
+    color:#333;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+}
+
+.date-card h1{
+
+    color:#ff4f94;
+
+    margin-bottom:25px;
+
+}
+
+.thankyou{
+
+    font-size:22px;
+
+    margin-bottom:40px;
+
+}
+
+.details{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+
+}
+
+.detail-box{
+
+    background:#ffe8f1;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    width:180px;
+
+}
+
+.detail-box h3{
+
+    margin-bottom:15px;
+
+}
+
+.date-card h2{
+
+    color:#ff4f94;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:45px;
+
+}
+
+
+
+
+/* ==========================================
+BUTTON GROUP
+========================================== */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+#declineButton{
+
+    background:transparent;
+
+    color:white;
+
+    border:2px solid rgba(255,255,255,.7);
+
+    padding:20px 55px;
+
+    border-radius:50px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+#declineButton:hover{
+
+    background:white;
+
+    color:#333;
+
+    transform:scale(1.05);
+
+}
+
+
+
